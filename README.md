@@ -209,7 +209,7 @@ customer-shopping-behavior-analysis/
 ### Quick-Start Instructions
 1. **Clone the repository and install Python dependencies:**
    ```bash
-   git clone https://github.com/<your-username>/customer-shopping-behavior-analysis.git
+   git clone https://github.com/<ImTshepi98>/customer-shopping-behavior-analysis.git
    cd customer-shopping-behavior-analysis
    pip install -r requirements.txt
    ```
