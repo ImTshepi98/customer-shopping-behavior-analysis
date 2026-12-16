@@ -238,6 +238,6 @@ customer-shopping-behavior-analysis/
 ## Author & Contact
 
 * **Tshepiso Promise Lewele** — BSc Honours in Computer Science | Microsoft Certified: Azure Data Fundamentals (DP-900)
-* **GitHub:** [github.com/\<ImTshepi98\>](https://github.com/ImTshepi98)
+* **GitHub:** [github.com/\ImTshepi98>](https://github.com/ImTshepi98)
 * **Email:** [masterts.lewele98@gmail.com](mailto:masterts.lewele98@gmail.com)
 
